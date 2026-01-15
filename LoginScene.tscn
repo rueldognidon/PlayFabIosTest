@@ -1,3 +1,21 @@
-[gd_scene format=3 uid="uid://cnetxqqqiy1s1"]
+[gd_scene load_steps=2 format=3 uid="uid://cnetxqqqiy1s1"]
 
-[node name="LoginScene" type="Node2D"]
+[ext_resource type="Script" uid="uid://bcfgnk6nj2hr7" path="res://LoginScene.cs" id="1_6uvr8"]
+
+[node name="LoginScene" type="Node2D" node_paths=PackedStringArray("LoginButton", "DebugItemList")]
+script = ExtResource("1_6uvr8")
+LoginButton = NodePath("LoginButton")
+DebugItemList = NodePath("DebugItemList")
+
+[node name="LoginButton" type="Button" parent="."]
+offset_left = 456.0
+offset_top = 208.0
+offset_right = 664.0
+offset_bottom = 313.0
+text = "Login"
+
+[node name="DebugItemList" type="ItemList" parent="."]
+offset_left = 129.0
+offset_top = 337.0
+offset_right = 993.0
+offset_bottom = 625.0
